@@ -1,5 +1,7 @@
 # Blender Procedural
 
+[Work with AI](#work-with-ai) · [Skills and plugins](https://github.com/TheIrumStudio/creative-plugins)
+
 [**See the vessel in Ocean Forge**](https://github.com/TheIrumStudio/ocean-forge) · [ZIP](https://github.com/TheIrumStudio/blender-procedural/archive/refs/heads/main.zip)
 
 Build a research vessel from hull sections, rails, winches and a crane, or design a new prop from a small JSON file. Each run produces an editable Blender scene, a static GLB and a geometry report.
@@ -39,6 +41,63 @@ For natural-language design, copy the entire `skills/blender-procedural` directo
 ## Verification and limits
 
 Run `python3 tests/smoke.py --full` with Blender on PATH. Tests cover both designs, invalid geometry instructions and overwrite protection. The exporter checks mesh count, triangle count, normals and colour attributes. These are static visual assets. Intersecting parts and open tubes are possible. Inspect geometry before using it for fabrication or collision.
+
+## Work with AI
+
+Choose **one** setup for your assistant. Run commands in a terminal, reopen your agent, then paste a task below. The examples use local tools and need no paid model API in the scripts.
+
+**Local tools**  Blender 5.2 with the glTF exporter on PATH. Static models.
+
+### Install a plugin or skill
+
+**Claude Code**
+
+```sh
+claude plugin marketplace add TheIrumStudio/creative-plugins
+claude plugin install blender-procedural@theirumstudio
+```
+
+**Codex CLI**
+
+```sh
+codex plugin marketplace add TheIrumStudio/creative-plugins
+codex plugin add blender-procedural@theirumstudio
+```
+
+Register the [studio marketplace](https://github.com/TheIrumStudio/creative-plugins) once per client. For the following clients, run the matching block only.
+
+```sh
+# Google Antigravity
+agy plugin install https://github.com/TheIrumStudio/blender-procedural
+
+# Gemini CLI
+gemini extensions install https://github.com/TheIrumStudio/blender-procedural --ref=v1.1.0
+
+# GitHub Copilot CLI
+copilot plugin marketplace add TheIrumStudio/creative-plugins
+copilot plugin install blender-procedural@theirumstudio
+
+# Cursor / Agent Skills
+npx skills add TheIrumStudio/blender-procedural --skill blender-procedural -a cursor
+```
+
+To choose a different agent or skill, run `npx skills add TheIrumStudio/blender-procedural`. Alternatively, copy a complete skill folder from [skills/](skills/) to the project’s `.agents/skills/` or `.claude/skills/` directory. Keep its license and assets.
+
+### Give the agent a task
+
+In Claude Code, use the slash command for the installed plugin. For Codex, use the dollar-prefixed skill name. In Gemini, Antigravity, Copilot or Cursor, ask for the skill by name and paste the task.
+
+**[blender-procedural](skills/blender-procedural/SKILL.md)** · Claude Code `/blender-procedural:blender-procedural` · Codex `$blender-procedural`
+
+> Build the included Haemu research vessel in a fresh output directory. Deliver model.blend, model.glb and report.json. Check for eight mesh groups and 48,992 triangles.
+
+**With your own input**
+
+> Adapt beacon.json into a six-metre ivory beacon with a copper roof. Verify the height and preserve the source design.
+
+For a chat assistant without local execution, attach the relevant SKILL.md or share its link and ask for a plan, file changes and commands. Ask it to label untested steps. A link alone cannot run your local tools.
+
+[Browse all five skills and the optional read-only MCP guide](https://github.com/TheIrumStudio/creative-plugins). [Free for noncommercial use](LICENSE). [Paid written agreement required before commercial use](COMMERCIAL.md).
 
 ## Terms
 

@@ -1,0 +1,19 @@
+# Blender Procedural
+
+> Generate editable hard-surface 3D assets from a design brief with Blender Python. Export a Blender scene, a static GLB and a mesh report. Free for noncommercial use. Commercial use requires a paid license.
+
+설계 요청을 바탕으로 Blender Python으로 3D 모델을 만들고 편집 가능한 원본과 GLB, 메시 보고서를 출력합니다.
+
+Blender 5.2 with the glTF exporter on PATH. Static models.
+
+## Skills
+
+- [blender-procedural](https://raw.githubusercontent.com/TheIrumStudio/blender-procedural/main/skills/blender-procedural/SKILL.md): Generate editable Blender models and validate GLB
+
+## Setup and terms
+
+- [Examples](https://github.com/TheIrumStudio/blender-procedural#work-with-ai)
+- [한국어](https://github.com/TheIrumStudio/blender-procedural/blob/main/README.ko.md)
+- [License](https://github.com/TheIrumStudio/blender-procedural/blob/main/LICENSE)
+- [Paid commercial use](https://github.com/TheIrumStudio/blender-procedural/blob/main/COMMERCIAL.md)
+- [Marketplace](https://github.com/TheIrumStudio/creative-plugins)
