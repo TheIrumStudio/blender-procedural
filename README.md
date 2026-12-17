@@ -1,6 +1,6 @@
 # Blender Procedural
 
-[Work with AI](#work-with-ai) · [Skills and plugins](https://github.com/TheIrumStudio/creative-plugins)
+[Work with AI](#work-with-ai) · [Skills and plugins](https://github.com/TheIrumStudio/creative-plugins) · [Gallery and prompts](https://theirumstudio.github.io/creative-plugins/) · [MCP Registry](https://registry.modelcontextprotocol.io/?q=irum-creative-mcp)
 
 [**See the vessel in Ocean Forge**](https://github.com/TheIrumStudio/ocean-forge) · [ZIP](https://github.com/TheIrumStudio/blender-procedural/archive/refs/heads/main.zip)
 

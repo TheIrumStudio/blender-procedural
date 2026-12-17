@@ -1,0 +1,18 @@
+{
+  "name": "blender-procedural",
+  "version": "1.1.0",
+  "author": {
+    "name": "The Irum Studio Co., Ltd.",
+    "email": "support@theirumstudio.com",
+    "url": "https://theirumstudio.com/"
+  },
+  "license": "LicenseRef-TheIrumStudio-Noncommercial-1.0",
+  "homepage": "https://github.com/TheIrumStudio/blender-procedural",
+  "repository": "https://github.com/TheIrumStudio/blender-procedural",
+  "description": "Generate editable hard-surface 3D assets from a design brief with Blender Python. Export a Blender scene, a static GLB and a mesh report. Noncommercial use is free. Paid commercial license required.",
+  "displayName": "Blender Procedural",
+  "logo": "assets/studio.png",
+  "suggestedPrompts": [
+    "Create a harbour beacon in Blender and export a GLB."
+  ]
+}
