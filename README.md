@@ -6,7 +6,14 @@ Build a research vessel from hull sections, rails, winches and a crane, or desig
 
 [한국어](README.ko.md) · [Shape guide](skills/blender-procedural/references/design.md) · [Codex skill](skills/blender-procedural/SKILL.md) · [License](LICENSE)
 
+![Blender Workbench · Haemu 07](docs/model.jpg)
+
+<details>
+<summary>See Haemu 07 underway</summary>
+
 ![Haemu 07 research vessel shown in an ocean scene](docs/preview.jpg)
+
+</details>
 
 **Haemu 07** has eight named mesh groups and 48,992 triangles in Blender 5.2.2. The water, lighting and motion in this illustration come from a separate WebGL scene. The generator builds the vessel.
 

@@ -6,7 +6,14 @@
 
 [English](README.md) · [도형 작성법](skills/blender-procedural/references/design.md) · [Codex 스킬](skills/blender-procedural/SKILL.md) · [이용 조건](LICENSE)
 
+![Blender Workbench · Haemu 07](docs/model.jpg)
+
+<details>
+<summary>바다에 띄운 모습</summary>
+
 ![바다 장면에서 본 조사선 해무 07](docs/preview.jpg)
+
+</details>
 
 **해무 07**은 Blender 5.2.2 기준 메시 그룹 8개와 삼각형 48,992개로 구성됩니다. 생성 범위는 조사선입니다. 사진의 바다, 조명과 움직임은 별도 WebGL 장면에서 구현했습니다.
 
