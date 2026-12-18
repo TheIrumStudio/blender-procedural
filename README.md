@@ -102,3 +102,5 @@ For a chat assistant without local execution, attach the relevant SKILL.md or sh
 ## Terms
 
 © 2026 The Irum Studio Co., Ltd. Free for [noncommercial use](LICENSE). [Commercial use](COMMERCIAL.md) requires a separate paid written agreement in advance. Blender is a separate dependency and is distributed under its own terms.
+
+Commercial license inquiries and optional use registration: [theirumstudio.com/license](https://theirumstudio.com/license/en/)
